@@ -14,6 +14,8 @@ Ambos niveles se completaron: fitness máximo de 4641,5 en A y de 4846 en B.
 | `codigo/` | `forero_rodriguez_torres_escenarioA.lua` y `…B.lua` (script de clase con las modificaciones marcadas `[MOD-n]` y comentado función por función) y los estados iniciales de cada nivel (`.State`) |
 | `modelos/` | Poblaciones finales entrenadas (`.pool`); cada una contiene el mejor individuo de su escenario |
 | `analisis/` | `forero_rodriguez_torres_analisis_punto3.ipynb` y los registros de entrenamiento que lee (`datos/`) |
+| `evidencias/` | Población guardada en el instante del récord del escenario B (generación 21), con la que se reprodujo la captura de la mejor generación |
+| `REGISTRO_CAMBIOS.md` | Registro detallado de las modificaciones `[MOD-n]` del script, sus verificaciones y los incidentes del entrenamiento. Las rutas que menciona (`trabajo/`, `entregables/`) son las de la carpeta de trabajo original, y los scripts se llamaban `forero_martin_escenario{A,B}.lua` antes de renombrarlos con los apellidos del grupo |
 
 ## Requisitos
 
