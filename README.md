@@ -8,6 +8,8 @@ Este repositorio reúne el código y los modelos entrenados de los puntos 2, 3 y
 
 | Carpeta | Punto |
 |---|---|
+| [`punto2_svm/`](punto2_svm/) | Punto 2: máquinas de vectores de soporte (SVM) con el Lemon Quality Dataset |
 | [`punto3_algoritmo_genetico/`](punto3_algoritmo_genetico/) | Punto 3: algoritmo genético (NEAT) en *Super Mario World* |
+| [`punto4_cnn/`](punto4_cnn/) | Punto 4: redes neuronales convolucionales (CNN) con el Lemon Quality Dataset |
 
 Cada carpeta tiene su propio README con el contenido y las instrucciones para ejecutarla.
