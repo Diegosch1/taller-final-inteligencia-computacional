@@ -1,0 +1,4 @@
+salidas_notebook/
+.ipynb_checkpoints/
+__pycache__/
+checkpoint.pool

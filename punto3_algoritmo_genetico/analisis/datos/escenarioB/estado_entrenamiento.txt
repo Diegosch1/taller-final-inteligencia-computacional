@@ -1,0 +1,17 @@
+actualizado=2026-11-24 22:57:42
+captura_gen1=1
+captura_nivel_completado=1
+completados_gen=0
+escenario=B
+eval_gen=0
+fitness_max=4846
+generacion_actual=28
+mejor_fitness_gen=4846
+mejor_generacion=21
+minutos_fitness_1000=7.52
+nivel=Yoshi's Island 2 (nivel 1-2)
+poblacion=300
+primera_gen_fitness_1000=6
+primera_gen_nivel_completado=17
+segundos=10725
+semilla=20261124
